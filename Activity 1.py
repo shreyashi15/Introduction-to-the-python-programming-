@@ -1,0 +1,7 @@
+print("Hello World!")
+print(" My Name Is Shreyashi")
+print(" the result of 5 + 3 is ", 5 + 3 )
+print(" the result of 5 - 3 is " , 5 - 3 )
+print(" the result of 5 * 3 is ", 5 * 3 )
+print(" the result of 5 / 3 is " , 5 / 3 )
+print(" the result of 5 // 3 is " , 5 // 3 )
